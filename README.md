@@ -1,7 +1,8 @@
 # VLAN Lab (Basic VLANs)
 
 One switch (ESW1) is divided into three VLANs. Router R7 has one interface connected to each VLAN.
-<img width="1052" height="741" alt="Screenshot 2026-12-17 223731" src="https://github.com/user-attachments/assets/522728de-6150-4688-b707-c76ce9050920" />
+<img width="1052" height="741" alt="Screenshot 2026-12-17 223731" src="https://github.com/user-attachments/assets/5382822d-bdea-4e63-aff7-8ed1a7d7911b" />
+
 | VLAN | Name        | Subnet         | Devices | R7 Interface        |
 |------|-------------|----------------|---------|---------------------|
 | 10   | Engineering | 10.0.0.0/26    | R1, R2  | f0/0 (10.0.0.3/26)  |
